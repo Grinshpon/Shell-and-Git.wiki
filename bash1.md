@@ -1,4 +1,4 @@
-### The Terminal and Shell
+## The Terminal and Shell
 
 Simply put, a shell is a program that takes inputs and runs processes or jobs. The user will type a command and expect some sort of output, or side effect. The shell makes it possible to compose commands and programs that can run simple and complicated processes with only one line of code. While it may seem less intuitive than a graphical interface at first glance, it is in fact, much more powerful and scales much better.
 
