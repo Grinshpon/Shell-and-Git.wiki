@@ -1,4 +1,4 @@
-### Finding Things and Pipes
+## Finding Things and Pipes
 
 Let's say you have a large file and want to find occurrences of some specific keyword or pattern. For that, we have `grep` and `sed`, which make use of regular expressions. For our purposes, we will be making simple patterns, as regular expressions are beyond the scope of this talk.
 
