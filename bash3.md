@@ -40,3 +40,5 @@ You can also use `less` to read a file (and press q to quit from it).
     $ less b.txt
 
 Sometimes you may run a command and be told that you do not have permission to either read from, write to, or execute that file. If your user has the power to use `sudo` then you may be able to interact with that file after all. `sudo` is a way of granting yourself higher permissions, but you must be careful when using it, as it could lead to disastrous consequences if you, for example, delete or overwrite an important system file.
+
+[next page](bash4)
