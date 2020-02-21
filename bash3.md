@@ -1,4 +1,4 @@
-### Commands and Permissions
+## Commands and Permissions
 
 Looking at the `ls` command, we can provide an argument to it in the form of the directory that we want it to look at.
 
